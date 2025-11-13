@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+}
+
+
+#meun{
+    background-color: blue;
+    width: auto;
+    /*height: 50px;*/
+    color: #fff;
+    text-align: right;
+    padding: 20px 50px;
+    border-radius: 5px;
+}
+
+#meun a{
+    background-color: rgb(8, 8, 44);
+    color: #fff;
+    font-weight: 600;
+    padding: 10px 30px;
+    margin: 1px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+#meun a:hover{
+    background-color: rgb(172, 192, 56);
+}
+
+#hero{
+    width: auto;
+    height: 450px;
+    margin-top: 5px;
+    background-color: blueviolet;
+    border-radius: 5px;
+    text-align: center;
+    padding-top: 70px;
+    
+}
+
+#hero h1{
+    font-size: 60px;
+    color: #fff;
+}
+
+#hero p{
+    margin-top: 20px;
+    color: #fff;
+    font-size: 40px;
+}
+
+#hero a{
+    background-color: blue;
+    color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 50px;
+    display: inline-block;
+}
+
+#hero a:hover{
+    background-color: rgb(71, 71, 139);
+}
+
+#courses{
+    margin-top: 50px;
+    text-align: center;
+}
+
+#courses h1{
+    font-size: 3rem;
+    color:  black;
+    text-align: center;
+}
+
+#courses img{
+    height: 200px;
+    margin-top: 30px;
+    padding: 8px;
+}
